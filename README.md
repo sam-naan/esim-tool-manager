@@ -4,7 +4,7 @@
 
 ## What problem this solves
 
-eSim depends on several external tools (Ngspice, KiCad, GHDL, Verilator, OpenModelica, …). Setting these up correctly, and knowing which are missing, outdated, or incompatible, is currently a manual and error-prone process. This tool automates detecting, checking, and (soon) installing/updating them, with a single command giving a full environment health report.
+eSim depends on several external tools (Ngspice, KiCad, GHDL, Verilator, OpenModelica, …). Setting these up correctly, and knowing which are missing, outdated, or incompatible, is currently a manual and error-prone process. This tool automates detecting, checking, and installing registered tools, with a single command giving a full environment health report. Automatic update functionality is planned future work.
 
 ## Features (current)
 
@@ -24,9 +24,16 @@ eSim depends on several external tools (Ngspice, KiCad, GHDL, Verilator, OpenMod
 
 ## Installation
 
+Linux/Ubuntu with `apt` is currently supported.
+
 ```bash
 git clone <your-repo-url>
 cd esim-tool-manager
+
+python3 -m venv .venv
+source .venv/bin/activate
+
+python -m pip install --upgrade pip
 pip install -e .
 ```
 
