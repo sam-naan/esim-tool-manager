@@ -1,5 +1,8 @@
 # Usage — eSim Tool Manager
 
+> Note: The command outputs in this document are examples and may differ
+> depending on the installed Ubuntu version and available tools.
+
 ## Installation
 
 ```bash
