@@ -1,0 +1,57 @@
+# eSim Tool Manager — Tool Registry
+#
+# Adding support for a new tool requires ONLY a new entry here — no code changes.
+# NOTE: version_regex / min_version below are placeholders where marked TODO.
+# Verify exact minimum versions against eSim's official installation docs/scripts
+# before submission — do not present unverified numbers as fact in your report.
+
+tools:
+  - name: ngspice
+    description: "Circuit simulator used by eSim for SPICE simulation"
+    check_cmd: "ngspice -v"
+    version_regex: "ngspice[- ]([0-9]+)"
+    min_version: "TODO_VERIFY"
+    install_cmd:
+      apt: "sudo apt install -y ngspice"
+    update_cmd:
+      apt: "sudo apt install --only-upgrade -y ngspice"
+
+  - name: kicad
+    description: "PCB design tool integrated with eSim"
+    check_cmd: "kicad-cli version"
+    version_regex: "([0-9]+\\.[0-9]+)"
+    min_version: "TODO_VERIFY"
+    install_cmd:
+      apt: "sudo apt install -y kicad"
+    update_cmd:
+      apt: "sudo apt install --only-upgrade -y kicad"
+
+  - name: ghdl
+    description: "VHDL simulator used for digital simulation in eSim"
+    check_cmd: "ghdl --version"
+    version_regex: "GHDL ([0-9]+\\.[0-9]+)"
+    min_version: "TODO_VERIFY"
+    install_cmd:
+      apt: "sudo apt install -y ghdl"
+    update_cmd:
+      apt: "sudo apt install --only-upgrade -y ghdl"
+
+  - name: verilator
+    description: "Verilog simulator used for digital simulation in eSim"
+    check_cmd: "verilator --version"
+    version_regex: "Verilator ([0-9]+\\.[0-9]+)"
+    min_version: "TODO_VERIFY"
+    install_cmd:
+      apt: "sudo apt install -y verilator"
+    update_cmd:
+      apt: "sudo apt install --only-upgrade -y verilator"
+
+  - name: openmodelica
+    description: "Modelica simulation engine used by eSim's OM connector"
+    check_cmd: "omc --version"
+    version_regex: "OpenModelica ([0-9]+\\.[0-9]+)"
+    min_version: "TODO_VERIFY"
+    install_cmd:
+      apt: "sudo apt install -y openmodelica"
+    update_cmd:
+      apt: "sudo apt install --only-upgrade -y openmodelica"

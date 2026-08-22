@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Keep the logs/ directory in git, but not the run logs themselves
+logs/*.log
