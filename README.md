@@ -64,7 +64,7 @@ Tools are never hardcoded — they're defined declaratively in `config/tools.yam
 ## Limitations (current stage)
 
 - Minimum version thresholds in `config/tools.yaml` are marked `TODO_VERIFY` and must be confirmed against eSim's official documentation before being presented as final.
-- `doctor` is not yet implemented (see roadmap in CHANGELOG.md).
+- `doctor` provides a combined environment health report with an overall health verdict.
 - Linux/Ubuntu (apt) only in this stage; Windows support is future work.
 - `install` runs real system commands (e.g. `sudo apt install`) when not in `--dry-run` mode — review `config/tools.yaml` before running without `--dry-run`.
 
